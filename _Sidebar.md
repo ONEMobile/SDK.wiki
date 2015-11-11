@@ -3,10 +3,10 @@
 * [[ Introduction ]]
 
 **Using our SDK**
-* [Android](https://github.com/ONEMobile/SDK/wiki/Android)
-    * [Prerequisites]()
+* [[ Android ]]
+    * [[ Prerequisites ]]
     * [Setup]()
-    * [JavaDoc](https://github.com/ONEMobile/SDK/wiki/JavaDoc)
+    * [[ JavaDoc ]]
     * [Sample]()
 * [iOS]()
     * [Prerequisites]()
