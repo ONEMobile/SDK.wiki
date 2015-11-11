@@ -18,19 +18,18 @@ The following section shows how to create a sample project within Eclipse and in
 -  Open Your Project and add the following permissions in your project AndroidManifest.xml sample file for configuration and user permission.
 
 
-     <uses-permission android:name="android.permission.INTERNET" /> 
-     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />     
-     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />  
-     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
-     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION/>
-     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    `<uses-permission android:name="android.permission.INTERNET" />`   
+    `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />`   
+    `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`     
+    `<uses-permission android:name="android.permission.READ_PHONE_STATE" />`  
+    `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION/>`   
+    `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`   
 
-     <service android:name="com.lib.linonesdkandroid.LinSdkService" android:exported="false" />
+    `<service android:name="com.lib.linonesdkandroid.LinSdkService" android:exported="false" />`   
 
-     <activity  
-       android:name="com.google.android.gms.ads.AdActivity"
-       android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
-       android:theme="@android:style/Theme.Translucent"
-     />
+    `<activity`  
+     `android:name="com.google.android.gms.ads.AdActivity"`  
+     `android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"`  
+       `android:theme="@android:style/Theme.Translucent"/>`  
 
 
