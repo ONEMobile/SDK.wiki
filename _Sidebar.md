@@ -12,4 +12,5 @@
     * [Prerequisite](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
     * [Setup]()
     * [Sample]()
-* [[ Privacy ]]
+ 
+**[[ Privacy ]]**
