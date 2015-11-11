@@ -9,6 +9,6 @@
     * [[ JavaDoc ]]
     * [Sample]()
 * [iOS]()
-    * [Prerequisite]()
+    * [Prerequisite](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
     * [Setup]()
     * [Sample]()
