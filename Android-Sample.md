@@ -52,6 +52,7 @@
 
     // Create LinOneSDK object
     // here lin-xx-xxxxxxxxxx is Publisher Code and is mandatory.
+**For Publisher Code contact partners@one-mobile.com**
 
     LinOneBanner interstitalAd = new LinOneBanner(this,"lin-xx-xxxxxxxxxx");
 
