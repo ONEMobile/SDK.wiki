@@ -11,5 +11,4 @@
 * [iOS]()
     * [Prerequisites]()
     * [Setup]()
-    * [JavaDoc]()
     * [Sample]()
