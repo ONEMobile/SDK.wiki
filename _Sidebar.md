@@ -5,12 +5,12 @@
 **Using our SDK**
 * [[ Android ]]
     * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/Android-Prerequisite)
-    * [Setup]()
+    * [ Setup ](https://github.com/ONEMobile/SDK/wiki/Android-Setup)
     * [[ JavaDoc ]]
-    * [Sample](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
+    * [ Sample ](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
 * [iOS]()
-    * [Prerequisite](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
-    * [Setup]()
-    * [Sample]()
+    * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
+    * [ Setup ]()
+    * [ Sample ]()
  
 **[[ Privacy ]]**
