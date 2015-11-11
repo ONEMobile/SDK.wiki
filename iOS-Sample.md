@@ -115,77 +115,67 @@ Delegate For Banner Ad
 
 
 
-Code Snippet For Interstitial Ad
+**Code Snippet For Interstitial Ad**   
 
+To implement delegate declare GADInterstitialDelegate.   
 
+    @property(nonatomic, strong) LinDFPBanner *linInterstitialAd;
 
-To implement delegate declare GADInterstitialDelegate.
+In viewDidload write the below code:-   
 
-@property(nonatomic, strong) LinDFPBanner *linInterstitialAd;
+     self.linInterstitialAd=[[LinDFPBanner alloc]init];
+     [self.linInterstitialAd InterstitialAdWithAdUnit:@"xxxxxxxxxxxxxxxxxxxxxxx"];
 
+    self.linInterstitialAd.interstitial.delegate=self;
 
-In viewDidload write the below code:-
-
-  self.linInterstitialAd=[[LinDFPBanner alloc]init];
-    [self.linInterstitialAd InterstitialAdWithAdUnit:@"xxxxxxxxxxxxxxxxxxxxxxx"];
-
-self.linInterstitialAd.interstitial.delegate=self;
-
-    self.linInterstitialAd.PubID=@”lin-xxxxxxxxxx”;
-    NSDictionary *preferences=@{
+      self.linInterstitialAd.PubID=@”lin-xxxxxxxxxx”;
+      NSDictionary *preferences=@{
                                 @"GeoInfo":@"YES",
                                 @"NetworkInfo":@"YES",
                                 @"DeviceInfo":@"YES"
                                 };
     
-    [self.linInterstitialAd setApplicationType:TypeBusiness];
+      [self.linInterstitialAd setApplicationType:TypeBusiness];
     
+     // for custom targeting 
 
-// for custom targeting 
+     [self.linInterstitialAd.LinTarget setValue:@"xxt" forKey:@"yy"];
+ 
+     [self.linInterstitialAd loadRequestLin:[LinDFPBanner LinRequest] interstitial:self.linInterstitialAd.interstitial preferences:preferences andVC:self];
+ 
+    // Check ad is ready in event like button action
 
-    [self.linInterstitialAd.LinTarget setValue:@"xxt" forKey:@"yy"];
-
-
-    [self.linInterstitialAd loadRequestLin:[LinDFPBanner LinRequest] interstitial:self.linInterstitialAd.interstitial preferences:preferences andVC:self];
-
-
-
-// Check ad is ready in event like button action
-
-if (self.linInterstitialAd.interstitial.isReady) {
-        [self.linInterstitialAd.interstitial presentFromRootViewController:self];
+     if (self.linInterstitialAd.interstitial.isReady) {
+         [self.linInterstitialAd.interstitial presentFromRootViewController:self];
         
+     }
+
+**Delegate For Interstitial Ad**
+
+    - (void)interstitialDidDismissScreen:(DFPInterstitial *)interstitial {
+        // Called just after dismissing an interstitial and it has animated off the screen.
+       }
+    - (void)interstitialDidReceiveAd:(GADInterstitial *)ad{
+        // Called when an interstitial ad request succeeded. Show it at the next transition point in your
+        // application such as when transitioning between view controllers.
+    }
+    - (void)interstitial:(GADInterstitial *)ad didFailToReceiveAdWithError:(GADRequestError *)error{    
+        // Called when an interstitial ad request completed without an interstitial to
+        // show. This is common since interstitials are shown sparingly to users.
+    }
+    - (void)interstitialWillPresentScreen:(GADInterstitial *)ad{
+        //Called just before presenting an interstitial. After this method finishes the interstitial will
+        // animate onto the screen. Use this opportunity to stop animations and save the state of your
+        // application in case the user leaves while the interstitial is on screen (e.g. to visit the App
+        // Store from a link on the interstitial).
+    }
+    - (void)interstitialWillDismissScreen:(GADInterstitial *)ad{
+        // Called before the interstitial is to be animated off the screen.
     }
 
-
-
-* publisher Id ”lin-xxxxxxxx”  will be provided separately
-Delegate For Interstitial Ad
-
-- (void)interstitialDidDismissScreen:(DFPInterstitial *)interstitial {
-    // Called just after dismissing an interstitial and it has animated off the screen.
-   }
-- (void)interstitialDidReceiveAd:(GADInterstitial *)ad{
-    // Called when an interstitial ad request succeeded. Show it at the next transition point in your
-    // application such as when transitioning between view controllers.
-}
-- (void)interstitial:(GADInterstitial *)ad didFailToReceiveAdWithError:(GADRequestError *)error{    
-    // Called when an interstitial ad request completed without an interstitial to
-    // show. This is common since interstitials are shown sparingly to users.
-}
-- (void)interstitialWillPresentScreen:(GADInterstitial *)ad{
-    //Called just before presenting an interstitial. After this method finishes the interstitial will
-    // animate onto the screen. Use this opportunity to stop animations and save the state of your
-    // application in case the user leaves while the interstitial is on screen (e.g. to visit the App
-    // Store from a link on the interstitial).
-}
-- (void)interstitialWillDismissScreen:(GADInterstitial *)ad{
-    // Called before the interstitial is to be animated off the screen.
-}
-
-- (void)interstitialWillLeaveApplication:(GADInterstitial *)ad{
-//     Called just before the application will background or terminate because the user clicked on ad
-//     ad that will launch another application (such as the App Store). The normal
-//     UIApplicationDelegate methods, like applicationDidEnterBackground:, will be called immediately
-//     before this.
-}
+    - (void)interstitialWillLeaveApplication:(GADInterstitial *)ad{
+    //     Called just before the application will background or terminate because the user clicked on ad
+    //     ad that will launch another application (such as the App Store). The normal
+    //     UIApplicationDelegate methods, like applicationDidEnterBackground:, will be called immediately
+    //     before this.
+    }
