@@ -41,51 +41,43 @@ Remember to set the delegate before making the request for an ad.
                                 @"GeoInfo":@"YES",
                                 @"NetworkInfo":@"YES"
                                 };
-Child-directed setting
 
-For purposes of the Children's Online Privacy Protection Act (COPPA), there is a setting called "tag for child directed treatment".
-As an app developer, you can indicate whether you want Google to treat your content as child-directed when you make an ad request. If you indicate that you want Google to treat your content as child-directed, we will take steps to disable IBA and remarketing ads on that ad request.
-If you set tagForChildDirectedTreatment to YES, you will indicate that your content should be treated as child-directed for purposes of COPPA.
-If you set tagForChildDirectedTreatment to NO, you will indicate that your content should not be treated as child-directed for purposes of COPPA.
-If you do not set tagForChildDirectedTreatment, ad requests will include no indication of how you would like your content treated with respect to COPPA.
-    [[LinDFPBanner LinRequest] tagForChildDirectedTreatment:YES];
-Content URL
+**Child-directed setting**
+
+For purposes of the [Children's Online Privacy Protection Act](http://business.ftc.gov/privacy-and-security/children%27s-privacy) (COPPA), there is a setting called "tag for child directed treatment". As an app developer, you can indicate whether you want Google to treat your content as child-directed when you make an ad request. If you indicate that you want Google to treat your content as child-directed, we will take steps to disable IBA and remarketing ads on that ad request. 
+- If you set tagForChildDirectedTreatment to YES, you will indicate that your content should be treated as child-directed for purposes of COPPA.
+- If you set tagForChildDirectedTreatment to NO, you will indicate that your content should not be treated as child-directed for purposes of COPPA. 
+- If you do not set tagForChildDirectedTreatment, ad requests will include no indication of how you would like your content treated with respect to COPPA.
+      [[LinDFPBanner LinRequest] tagForChildDirectedTreatment:YES];
+
+
+**Content URL**  
 Applications that monetize content matching a webpage's content may pass a content URL for keyword targeting.
 For example, if your application serves blog articles and is requesting an ad while showing content from the article http://googleadsdeveloper.blogspot.com/2013/10/upgrade-to-new-google-mobile-ads-sdk.html, then you can pass this URL to target relevant keywords:
 
-   [LinDFPBanner LinRequest].contentURL = @"http://xxx-yyy.com";
+     [LinDFPBanner LinRequest].contentURL = @"http://xxx-yyy.com";
 
+**App events**  
+App events allow you to create ads that can send messages to their application code. The application can then take actions based on these messages.You can listen for DFP specific app events using _GADAppEventDelegate_. These events may occur at any time during the ad's lifecycle, even before _GADBannerViewDelegate_'s _adViewDidReceiveAd_: is called.
 
+Remember to set the delegate using the _appEventDelegate_ property before making the request for an ad.
 
+**Declare GADAppEventDelegate**   
+     
+    self.linBannerView.appEventDelegate=self;   
+    // App event delegate    
+     - (void)adView:(DFPBannerView *)banner  didReceiveAppEvent:(NSString *)name
+        withInfo:(NSString *)info { 
+       }
 
-App events
-App events allow you to create ads that can send messages to their application code. The application can then take actions based on these messages.
-You can listen for DFP specific app events using GADAppEventDelegate. These events may occur at any time during the ad's lifecycle, even before GADBannerViewDelegate's adViewDidReceiveAd: is called.
- Remember to set the delegate using the appEventDelegate property before making the request for an ad.
-
-Declare GADAppEventDelegate .
-self.linBannerView.appEventDelegate=self;
-
-// App event delegate 
-- (void)adView:(DFPBannerView *)banner  didReceiveAppEvent:(NSString *)name
-  withInfo:(NSString *)info {
-
-}
-
-
-
-
-
-Manual impression counting
+**Manual impression counting**
   
- Manual impression counting is compatible only with direct-sold and house campaigns (i.e., creatives trafficked directly in DFP). It should not be used for backfill or third-party networks ads. For more details, see this help center article.
-
- You can manually send impression pings to DFP if you have special conditions for when an impression should be recorded. This can be done by first enabling a linBannerView for manual impressions prior to loading an ad:
+Manual impression counting is compatible only with direct-sold and house campaigns (i.e., creatives trafficked directly in DFP). It should not be used for backfill or third-party networks ads. For more details, see this help center article.You can manually send impression pings to DFP if you have special conditions for when an impression should be recorded. This can be done by first enabling a linBannerView for manual impressions prior to loading an ad:
     
-        self.linBannerView.enableManualImpressions = YES;
+    self.linBannerView.enableManualImpressions = YES;
 
-  When you determine that an ad has been successfully returned and is on screen, you can manually fire an impression:
-    
+When you determine that an ad has been successfully returned and is on screen, you can manually fire an impression:
+
     [self.linBannerView recordImpression];
 
 Note: Impressions are automatically fired when the adViewDidReceiveAd callback is invoked. You should only consider using this feature if you want to record impressions at a different point in time.
