@@ -4,11 +4,11 @@
 
 **Using our SDK**
 * [[ Android ]]
-    * [[ Prerequisites ]]
+    * [[ Prerequisite ]]
     * [Setup]()
     * [[ JavaDoc ]]
     * [Sample]()
 * [iOS]()
-    * [Prerequisites]()
+    * [Prerequisite]()
     * [Setup]()
     * [Sample]()
