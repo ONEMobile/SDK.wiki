@@ -8,9 +8,9 @@
     * [ Setup ](https://github.com/ONEMobile/SDK/wiki/Android-Setup)
     * [[ JavaDoc ]]
     * [ Sample ](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
-* [iOS]()
+* [[ iOS ]]
     * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
-    * [ Setup ]()
+    * [ Setup ](https://github.com/ONEMobile/SDK/wiki/iOS-Setup)
     * [ Sample ]()
  
 **[[ Privacy ]]**
