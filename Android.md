@@ -1,5 +1,4 @@
 This is the list of data elements collected by ONE SDK, the description of the data items and the purpose.
-Data element.
 
 - **AndroidID**  
 The ANDROID ID for Android devices is a 64-bit number (as a hex string) that is randomly generated on the first boot of a device and typically remains constant for the lifetime of the device. This value is formatted as lower case. This is used as the unique device identifier. which can help in understanding user pattern going further. This can be changed when user re-installs the OS
