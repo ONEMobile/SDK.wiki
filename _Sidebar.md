@@ -7,7 +7,7 @@
     * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/Android-Prerequisite)
     * [Setup]()
     * [[ JavaDoc ]]
-    * [Sample]()
+    * [Sample](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
 * [iOS]()
     * [Prerequisite](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
     * [Setup]()
