@@ -81,39 +81,30 @@ When you determine that an ad has been successfully returned and is on screen, y
     [self.linBannerView recordImpression];
 
 Note: Impressions are automatically fired when the adViewDidReceiveAd callback is invoked. You should only consider using this feature if you want to record impressions at a different point in time.
+ 
+     [self.linBannerView loadRequestLin:[LinDFPBanner LinRequest]
+     banner:self.linBannerView preferences:preferences];
 
+**Delegate For Banner Ad**
 
+    - (void)adViewDidReceiveAd:(DFPBannerView *)bannerView
+     {
+        /// Called when an ad request loaded an ad. This is a good opportunity to add this view to the
+        /// hierarchy if it has not been added yet. If the ad was received as a part of the server-side auto
+        /// refreshing, you can examine the hasAutoRefreshed property of the view.
+        NSLog(@"Ad Recived");
+    }
 
-    
-    [self.linBannerView loadRequestLin:[LinDFPBanner LinRequest]
- banner:self.linBannerView preferences:preferences];
-
-
-* publisher Id ”lin-xxxxxxxx”  will be provided separately
-Delegate For Banner Ad
-
-- (void)adViewDidReceiveAd:(DFPBannerView *)bannerView
-{
-    /// Called when an ad request loaded an ad. This is a good opportunity to add this view to the
-    /// hierarchy if it has not been added yet. If the ad was received as a part of the server-side auto
-    /// refreshing, you can examine the hasAutoRefreshed property of the view.
-    NSLog(@"Ad Recived");
-}
-
-
-- (void)adView:(DFPBannerView *)bannerView didFailToReceiveAdWithError:(GADRequestError *)error {
-    
-    /// Called when an ad request failed. Normally this is because no network connection was available
-    /// or no ads were available (i.e. no fill). If the error was received as a part of the server-side
-    /// auto refreshing, you can examine the has AutoRefreshed property of the view.
-    
-    NSLog(@"adView:didFailToReceiveAdWithError:%@", [error localizedDescription]);
-}
-- (void)adView:(DFPBannerView *)view willChangeAdSizeTo:(GADAdSize)size{
-}
-
-
-
+    - (void)adView:(DFPBannerView *)bannerView didFailToReceiveAdWithError:(GADRequestError *)error {
+        
+        /// Called when an ad request failed. Normally this is because no network connection was available
+        /// or no ads were available (i.e. no fill). If the error was received as a part of the server-side
+        /// auto refreshing, you can examine the has AutoRefreshed property of the view.
+        
+        NSLog(@"adView:didFailToReceiveAdWithError:%@", [error localizedDescription]);
+     }
+    - (void)adView:(DFPBannerView *)view willChangeAdSizeTo:(GADAdSize)size{
+    }
 
 **Code Snippet For Interstitial Ad**   
 
