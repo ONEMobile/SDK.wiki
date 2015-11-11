@@ -4,7 +4,7 @@
 
 **Using our SDK**
 * [[ Android ]]
-    * [[ Prerequisite ]]
+    * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/Android-Prerequisite)
     * [Setup]()
     * [[ JavaDoc ]]
     * [Sample]()
