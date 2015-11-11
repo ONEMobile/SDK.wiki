@@ -17,64 +17,46 @@ This is the Constructor for LINONE SDK  take context, unique publisherID and a f
 
 ### Method Summary
 
-`void destroy()`  
-`com.google.android.gms.ads.AdListener getAdListener()`  
-`com.google.android.gms.ads.AdSize getAdSize()`   
-`com.google.android.gms.ads.AdSize[] getAdSizes()`  
-`java.lang.String getAdUnitId()`  
-`com.google.android.gms.ads.doubleclick.AppEventListener getAppEventListener()`   
-`java.lang.String getMediationAdapterClassName()`    
-`com.google.android.gms.ads.doubleclick.OnCustomRenderedAdLoadedListener getOnCustomRenderedAdLoadedListener()`   
-`void onConnected(Bundle connectionHint)`   
-`void onConnectionFailed(com.google.android.gms.common.ConnectionResult result)`   
-`void onConnectionSuspended(int cause)`   
-`void pause()`  
-`void recordManualImpression()`  
-`void requestNewAd()`  
-This method is to request for new ad
-void
-requestNewAd(Bundle bundle)
-This method is to request for new ad with extra parameters
-void
-requestNewInterstitial()
-This method will make new Interstitial ad request from DFP
-void
-requestNewInterstitial(Bundle bundle)
-This method will make new Interstitial ad request from DFP with Bundle for extra parameters
-void
-resume() 
-void
-setAdListener(com.google.android.gms.ads.AdListener adListener) 
-void
-setAdUnitId(Context mContext, java.lang.String adUnitId)
-This method is to set adUnit
-void
-setAppEventListener(com.google.android.gms.ads.doubleclick.AppEventListener appEventListener) 
-com.google.android.gms.ads.doubleclick.PublisherInterstitialAd
-setInterstitialAd(java.lang.String adUnitId)
-Method to initialize Interstitial Ad with a DFP adUnit
-void
-setOnCustomRenderedAdLoadedListener(com.google.android.gms.ads.doubleclick.OnCustomRenderedAdLoadedListener onCustomRenderedAdLoadedListener) 
-void
-showAd(com.google.android.gms.ads.AdSize... adSizes)
-This is a custom built method over Google SDK to show ad.
-void
+**Google SDK Overriden Methods**
+- `void destroy()`  
+- `com.google.android.gms.ads.AdListener getAdListener()`  
+- `com.google.android.gms.ads.AdSize getAdSize()`   
+- `com.google.android.gms.ads.AdSize[] getAdSizes()`  
+- `java.lang.String getAdUnitId()`  
+- `com.google.android.gms.ads.doubleclick.AppEventListener getAppEventListener()`   
+- `java.lang.String getMediationAdapterClassName()`    
+- `com.google.android.gms.ads.doubleclick.OnCustomRenderedAdLoadedListener getOnCustomRenderedAdLoadedListener()`   
+- `void onConnected(Bundle connectionHint)`   
+- `void onConnectionFailed(com.google.android.gms.common.ConnectionResult result)`   
+- `void onConnectionSuspended(int cause)`   
+- `void pause()`  
+- `void recordManualImpression()`  
+- `void requestNewAd()`  
+- `void requestNewAd(Bundle bundle)`  
+- `void requestNewInterstitial()`  
+- `void requestNewInterstitial(Bundle bundle)`  
+- `void resume()`   
+- `void setAdListener(com.google.android.gms.ads.AdListener adListener)`  
 
+**SDK's Custom Methods**
 
+- `void setAdUnitId(Context mContext, java.lang.String adUnitId)`   
+    This method is to set adUnit
+- `void setAppEventListener(com.google.android.gms.ads.doubleclick.AppEventListener appEventListener)`   
+- `com.google.android.gms.ads.doubleclick.PublisherInterstitialAd setInterstitialAd(java.lang.String adUnitId)`  
+    Method to initialize Interstitial Ad with a DFP adUnit
+- `void setOnCustomRenderedAdLoadedListener(com.google.android.gms.ads.doubleclick.OnCustomRenderedAdLoadedListener onCustomRenderedAdLoadedListener)`    
+ 
+- `void showAd(com.google.android.gms.ads.AdSize... adSizes)`  
+    This is a custom built method over Google SDK to show ad.
 
-String  
-showAd(Bundle bundle, com.google.android.gms.ads.AdSize... adSizes)
-This is a custom built method over Google SDK to show ad with Bundle for extra parameter 
-                                                                                                                   getBuildVersion() (Added in version 3.0)
-void
-showAd(LinOneBanner.AD_SIZES adSize)
-Deprecated. 
-void
-showAd(LinOneBanner.AD_SIZES adSize, Bundle extras)
-Deprecated. 
-void
-showAd(LinOneBanner.AD_SIZES adSize, int width, int height)
-Deprecated. 
-void
-showAd(LinOneBanner.AD_SIZES adSize, int width, int height, Bundle extras)
-Deprecated. 
+- `void showAd(Bundle bundle, com.google.android.gms.ads.AdSize... adSizes)`  
+    This is a custom built method over Google SDK to show ad with Bundle for extra parameter 
+- `String getBuildVersion()`  
+    For version control.
+
+**Deprecated**  
+- `void showAd(LinOneBanner.AD_SIZES adSize)`  
+- `void showAd(LinOneBanner.AD_SIZES adSize, Bundle extras)`  
+- `void showAd(LinOneBanner.AD_SIZES adSize, int width, int height)`   
+- `void showAd(LinOneBanner.AD_SIZES adSize, int width, int height, Bundle extras)`   
