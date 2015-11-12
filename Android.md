@@ -11,6 +11,12 @@
 **Step 3: Integrate Ads**  
 [Follow the code sample to integrate ads](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
 
+
+**About SDK**
+* [Release Note]()
+* [Detail]()
+* [[ Privacy ]]
+
 **For More Information**  
 Need more information, or have any questions? If so, [contact us](@partners@one-mobile.com) to hear from one of our trained support professionals.
 
