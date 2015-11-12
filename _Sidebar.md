@@ -14,7 +14,7 @@
     * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
     * [ Setup ](https://github.com/ONEMobile/SDK/wiki/iOS-Setup)
     * [ Sample ](https://github.com/ONEMobile/SDK/wiki/iOS-Sample)
-    * [ Release Note ]()  
+    * [ Release Note ](https://github.com/ONEMobile/SDK/wiki/Release-Note#ios-ad-sdk-release-notes)  
 
 
 **[[ About SDK ]]**   
