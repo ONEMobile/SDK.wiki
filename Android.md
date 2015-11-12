@@ -14,7 +14,7 @@
 
 **About SDK**
 * [Release Note]()
-* [Detail]()
+* [Detail](https://github.com/ONEMobile/SDK/wiki/About-SDK#android-sdk)
 * [[ Privacy ]]
 
 **For More Information**  
