@@ -1,4 +1,4 @@
-##Android SDK##  
+## Android SDK
 
 This is the list of data elements collected by ONE SDK, the description of the data items and the purpose.
 
@@ -53,7 +53,7 @@ IP address of the device, if device is on Wi-Fi. Used for fetching user location
 
 ***
 
-##iOS SDK##  
+## iOS SDK  
 
 This is the list of data elements collected by ONE SDK, the description of the data items and the purpose.
 
