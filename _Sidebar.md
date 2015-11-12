@@ -17,5 +17,5 @@
     * [ Release Note ]()  
 
 
-**[[ About SDK ]]**  
-    - **[[ Privacy ]]**
+**[[ About SDK ]]**   
+* [[ Privacy ]]
