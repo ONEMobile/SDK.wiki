@@ -1,5 +1,6 @@
 **Getting Started**
 
+* [[ Home ]]  
 * [[ Introduction ]]
 
 **Using our SDK**
