@@ -6,9 +6,25 @@
 * Minor bug fixes.
 
 
-### v1.2 - September 27, 2015  
+### v1.2 - August 15, 2015  
 * Added Geofencing capability.
 * Battery optimization.
+* Minor bug fixes.
+
+### v1.1 - May 15, 2015
+* Initial Build wrapped with Google SDK to server ads.
+
+
+***
+
+# iOS Ad SDK Release Notes  
+
+### v1.3 - September 10, 2015   
+* Added Support for iOS 9.
+* Minor bug fixes.
+
+### v1.2 - August 15, 2015  
+* Added Geofencing capability.
 * Minor bug fixes.
 
 ### v1.1 - May 15, 2015
