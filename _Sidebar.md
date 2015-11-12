@@ -9,7 +9,7 @@
     * [ Setup ](https://github.com/ONEMobile/SDK/wiki/Android-Setup)
     * [[ JavaDoc ]]
     * [ Sample ](https://github.com/ONEMobile/SDK/wiki/Android-Sample)
-    * [ Release Note ]()
+    * [ Release Note ](https://github.com/ONEMobile/SDK/wiki/Android-Release-Note)
 * [[ iOS ]]
     * [ Prerequisite ](https://github.com/ONEMobile/SDK/wiki/iOS-Prerequisite)
     * [ Setup ](https://github.com/ONEMobile/SDK/wiki/iOS-Setup)
