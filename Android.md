@@ -13,7 +13,7 @@
 
 
 **About SDK**
-* [Release Note]()
+* [Release Note](https://github.com/ONEMobile/SDK/wiki/Release-Note#android-ad-sdk-release-notes)
 * [Detail](https://github.com/ONEMobile/SDK/wiki/About-SDK#android-sdk)
 * [[ Privacy ]]
 
