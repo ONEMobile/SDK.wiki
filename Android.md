@@ -18,5 +18,5 @@
 * [[ Privacy ]]
 
 **For More Information**  
-Need more information, or have any questions? If so, [contact us](@partners@one-mobile.com) to hear from one of our trained support professionals.
+Need more information, or have any questions? If so, contact us at partners@one-mobile.com.
 
