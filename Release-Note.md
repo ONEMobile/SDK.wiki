@@ -1,17 +1,21 @@
 # Android Ad SDK Release Notes  
 
-### v1.3 - November 01, 2015  
+### v3.1 - December 14, 2015 
+* Update for Google Play Service
+
+
+### v3.0 - November 01, 2015  
 * Added Support for Android M.
 * Added getBuild Method to get version number.
 * Minor bug fixes.
 
 
-### v1.2 - August 15, 2015  
+### v2.0 - August 15, 2015  
 * Added Geofencing capability.
 * Battery optimization.
 * Minor bug fixes.
 
-### v1.1 - May 15, 2015
+### v1.0 - May 15, 2015
 * Initial Build wrapped with Google SDK to server ads.
 
 
