@@ -1,7 +1,12 @@
 # Android Ad SDK Release Notes  
 
+### v4.0 - February 17, 2016 
+* Added additional analytics library.
+* Added support for AdMob Mediation Network.
+
+
 ### v3.1 - December 14, 2015 
-* Update for Google Play Service
+* Update for Google Play Service.
 
 
 ### v3.0 - November 01, 2015  
